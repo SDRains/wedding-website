@@ -15,9 +15,6 @@ export default function RegistryPage() {
           <p className="eyebrow">Registry</p>
           <h1 className="m-0 font-serif text-[clamp(42px,5.5vw,64px)] font-normal leading-[1.05] text-ink">With gratitude</h1>
           <p className="mt-1.5 text-[17px] leading-[1.7]">{registry.intro}</p>
-          <span className="mt-2 inline-flex min-h-9 items-center rounded-full border border-field px-[18px] text-[11px] font-normal uppercase tracking-[0.24em] text-body">
-            Coming soon
-          </span>
         </div>
       </section>
 

@@ -108,7 +108,7 @@ export default function Home() {
             <InfoCard
               href="/registry"
               title="Registry"
-              body="Your presence is the greatest gift. For those who have asked, our registry details are coming soon."
+              body="Your presence is the greatest gift. For those who have asked, you’ll find our registries and honeymoon fund here."
               cta="View registry"
             />
           </div>

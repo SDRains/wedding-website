@@ -24,16 +24,9 @@ export default function Layout({ title, children }: LayoutProps) {
         />
       </Head>
 
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-paper focus:px-4 focus:py-3"
-      >
-        Skip to content
-      </a>
-
       <header className="page-x flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b border-line-soft py-4">
-        <Link href="/" aria-label={`${names} — home`} className="py-1.5 font-script text-[34px] leading-none text-ink">
-          {couple.monogram}
+        <Link href="/" aria-label={`${names} — home`} className="font-script leading-none text-ink">
+          <img src='/logo_black.png' className='h-10 w-full object-cover' />
         </Link>
         <nav aria-label="Main" className="flex flex-wrap gap-x-8 gap-y-1">
           {nav.map((item) => {
