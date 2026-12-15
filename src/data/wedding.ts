@@ -18,7 +18,7 @@ export const wedding = {
   seatedBy: "4:20",
   city: "San Diego",
   region: "California",
-  rsvpBy: "January 8, 2027",
+  rsvpBy: "January 22, 2027",
 };
 
 export const venue = {
@@ -38,12 +38,38 @@ export const dressCode = {
   body: "We ask that guests join us in formal attire. Think suits & ties or floor-length and midi dresses.",
 };
 
-export type Hotel = { name: string; area: string; distance: string; url: string };
+export type Hotel = { name: string; address: string; area: string; distance: string; url: string };
 
+// Distances are approximate, from the venue at 643 G St.
 export const hotels: Hotel[] = [
-  { name: "[Hotel name]", area: "[Neighborhood]", distance: "[X] min from venue", url: "" },
-  { name: "[Hotel name]", area: "[Neighborhood]", distance: "[X] min from venue", url: "" },
-  { name: "[Hotel name]", area: "[Neighborhood]", distance: "[X] min from venue", url: "" },
+  {
+    name: "InterContinental San Diego",
+    address: "901 Bayfront Ct, San Diego, CA 92101",
+    area: "Waterfront",
+    distance: "About 5 min by car",
+    url: "https://www.ihg.com/intercontinental/hotels/us/en/san-diego/sanhb/hoteldetail",
+  },
+  {
+    name: "Courtyard by Marriott San Diego Downtown",
+    address: "530 Broadway, San Diego, CA 92101",
+    area: "Downtown",
+    distance: "About a 5 min walk",
+    url: "https://www.marriott.com/en-us/hotels/sancd-courtyard-san-diego-downtown/",
+  },
+  {
+    name: "Hilton San Diego Gaslamp Quarter",
+    address: "401 K St, San Diego, CA 92101",
+    area: "Gaslamp Quarter",
+    distance: "About a 10 min walk",
+    url: "https://www.hilton.com/en/hotels/sangqhf-hilton-san-diego-gaslamp-quarter/",
+  },
+  {
+    name: "Omni San Diego Hotel at the Ballpark",
+    address: "675 L St, San Diego, CA 92101",
+    area: "East Village",
+    distance: "About a 10 min walk",
+    url: "https://www.omnihotels.com/hotels/san-diego",
+  },
 ];
 
 export type Faq = { q: string; a: string; showHotels?: boolean };

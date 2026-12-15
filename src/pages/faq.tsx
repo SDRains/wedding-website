@@ -34,10 +34,11 @@ export default function FaqPage() {
                   <h2 className="m-0 font-serif text-[28px] font-medium leading-snug text-ink">{item.q}</h2>
                   <p className="m-0 max-w-[680px] text-base leading-[1.7]">{item.a}</p>
                   {item.showHotels && (
-                    <ul className="mt-1 grid list-none gap-4 p-0 sm:grid-cols-3">
-                      {hotels.map((hotel, i) => (
-                        <li key={i} className="flex flex-col gap-1.5 border border-line-soft bg-paper px-6 py-[22px]">
-                          <span className="font-serif text-[22px] text-ink">{hotel.name}</span>
+                    <ul className="mt-1 grid list-none gap-4 p-0 sm:grid-cols-2">
+                      {hotels.map((hotel) => (
+                        <li key={hotel.name} className="flex flex-col gap-1.5 border border-line-soft bg-paper px-6 py-[22px]">
+                          <span className="font-serif text-[22px] leading-snug text-ink">{hotel.name}</span>
+                          <span className="text-sm text-body">{hotel.address}</span>
                           <span className="text-sm text-muted">
                             {hotel.area} · {hotel.distance}
                           </span>
