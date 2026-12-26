@@ -143,15 +143,21 @@ export const registry = {
   intro:
     "Having you there to celebrate with us is the greatest gift of all. For those who have asked, we’ve put together a few registries below, along with a fund for our honeymoon.",
   items: [
-    { icon: "gift", name: "Williams Sonoma", blurb: "Kitchen and cooking favorites for the meals we’ll share around our table for years to come.", cta: "View registry", url: "https://www.williams-sonoma.com/registry/r6t8czghpm/registry-list.html" },
-    { icon: "home", name: "Crate & Barrel", blurb: "Everyday essentials and a few special pieces to help us make our house a home.", cta: "View registry", url: "https://www.crateandbarrel.com/gift-registry/stephen-rains/r7679211" },
     {
       icon: "plane",
       name: "Honeymoon Fund",
       blurb: "We’re saving for our first big adventure as a married couple. If you’d like to help us make a few memories along the way, we’d be so grateful.",
-      cta: "Contribute",
-      url: "",
+      cta: "Contribute on Venmo",
+      url: "https://venmo.com/u/StephenRains-2",
     },
+    {
+      icon: "gift",
+      name: "Amazon",
+      blurb: "A mix of practical picks and little extras for our new life together.",
+      cta: "View registry",
+      url: "https://www.amazon.com/wedding/guest-view/Z2UHVHATRP1P",
+    },
+    { icon: "home", name: "Crate & Barrel", blurb: "Everyday essentials and a few special pieces to help us make our house a home.", cta: "View registry", url: "https://www.crateandbarrel.com/gift-registry/stephen-rains/r7679211" },
   ] satisfies RegistryItem[],
 };
 
